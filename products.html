@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products | GvTechFix</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --blue:#2563eb;
+  --green:#22c55e;
+  --bg:#f4f7ff;
+  --card:#ffffff;
+  --text:#0f172a;
+  --muted:#64748b;
+}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+}
+body{
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* HEADER */
+header{
+  background:#fff;
+  padding:18px 24px;
+  box-shadow:0 2px 14px rgba(0,0,0,.08);
+}
+header h1{
+  color:var(--blue);
+  font-size:22px;
+}
+
+/* CONTAINER */
+.container{
+  max-width:1300px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+/* CATEGORY */
+.category{
+  margin-bottom:60px;
+}
+.category h2{
+  font-size:26px;
+  margin-bottom:20px;
+  color:var(--blue);
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  gap:20px;
+}
+
+/* CARD */
+.card{
+  background:var(--card);
+  border-radius:14px;
+  box-shadow:0 8px 24px rgba(0,0,0,.08);
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+}
+.card img{
+  width:100%;
+  height:150px;
+  object-fit:contain;
+  background:#f8fafc;
+  padding:10px;
+}
+.card .content{
+  padding:14px;
+  flex:1;
+}
+.card h3{
+  font-size:15px;
+  margin-bottom:6px;
+}
+.price{
+  font-size:14px;
+  color:var(--muted);
+}
+.our{
+  color:#16a34a;
+  font-weight:700;
+  margin-top:4px;
+}
+
+/* BUY BUTTON */
+.buy{
+  display:block;
+  text-align:center;
+  padding:12px;
+  background:var(--green);
+  color:#fff;
+  text-decoration:none;
+  font-weight:700;
+  font-size:14px;
+}
+
+/* FOOTER NOTE */
+.note{
+  text-align:center;
+  font-size:13px;
+  color:var(--muted);
+  margin-top:40px;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  .category h2{
+    font-size:22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>GvTechFix – Products</h1>
+</header>
+
+<div class="container">
+
+<!-- SSD -->
+<div class="category">
+<h2>💾 SSD</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7">
+<div class="content">
+<h3>240GB / 480GB SSD</h3>
+<div class="price our">From ₹1,750</div>
+</div>
+<a class="buy"
+href="https://wa.me/916383078776?text=Hello%20GvTechFix,%20I%20want%20SSD.%20Please%20share%20details.">
+Buy Now
+</a>
+</div>
+
+</div>
+</div>
+
+<!-- RAM -->
+<div class="category">
+<h2>🧠 RAM</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1591488320449-011701bb6704">
+<div class="content">
+<h3>DDR3 / DDR4 RAM</h3>
+<div class="price our">From ₹1,200</div>
+</div>
+<a class="buy"
+href="https://wa.me/916383078776?text=Hello%20GvTechFix,%20I%20need%20RAM.%20Please%20confirm.">
+Buy Now
+</a>
+</div>
+
+</div>
+</div>
+
+<!-- HDD -->
+<div class="category">
+<h2>🗄 Hard Disk</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1611186871348-b1ce696e52c9">
+<div class="content">
+<h3>500GB / 1TB HDD</h3>
+<div class="price our">From ₹2,200</div>
+</div>
+<a class="buy"
+href="https://wa.me/916383078776?text=Hello%20GvTechFix,%20I%20need%20Hard%20Disk.">
+Buy Now
+</a>
+</div>
+
+</div>
+</div>
+
+<!-- CABINET -->
+<div class="category">
+<h2>🖥 Cabinets</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5">
+<div class="content">
+<h3>Normal / RGB Cabinets</h3>
+<div class="price our">From ₹1,200</div>
+</div>
+<a class="buy"
+href="https://wa.me/916383078776?text=Hello%20GvTechFix,%20I%20need%20Cabinet.">
+Buy Now
+</a>
+</div>
+
+</div>
+</div>
+
+<!-- MONITOR -->
+<div class="category">
+<h2>🖥 Monitor</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04">
+<div class="content">
+<h3>LED Monitor 19” – 24”</h3>
+<div class="price our">From ₹4,500</div>
+</div>
+<a class="buy"
+href="https://wa.me/916383078776?text=Hello%20GvTechFix,%20I%20need%20Monitor.">
+Buy Now
+</a>
+</div>
+
+</div>
+</div>
+
+<!-- ACCESSORIES -->
+<div class="category">
+<h2>⌨ Accessories</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04">
+<div class="content">
+<h3>Keyboard / Mouse</h3>
+<div class="price our">From ₹250</div>
+</div>
+<a class="buy"
+href="https://wa.me/916383078776?text=Hello%20GvTechFix,%20I%20need%20Keyboard%20or%20Mouse.">
+Buy Now
+</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1606229365485-93a3b8ee0385">
+<div class="content">
+<h3>Wi-Fi / Bluetooth Dongle</h3>
+<div class="price our">From ₹450</div>
+</div>
+<a class="buy"
+href="https://wa.me/916383078776?text=Hello%20GvTechFix,%20I%20need%20WiFi%20or%20Bluetooth%20dongle.">
+Buy Now
+</a>
+</div>
+
+</div>
+</div>
+
+<!-- POWER -->
+<div class="category">
+<h2>⚡ Power & Cooling</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7">
+<div class="content">
+<h3>SMPS / CPU Cooling Fan</h3>
+<div class="price our">From ₹550</div>
+</div>
+<a class="buy"
+href="https://wa.me/916383078776?text=Hello%20GvTechFix,%20I%20need%20SMPS%20or%20Cooling%20Fan.">
+Buy Now
+</a>
+</div>
+
+</div>
+</div>
+
+<p class="note">
+Prices are indicative.  
+Contact GvTechFix on WhatsApp for latest price & installation support.
+</p>
+
+</div>
+
+</body>
+</html>
